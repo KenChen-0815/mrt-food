@@ -18,6 +18,10 @@
           color: #fff; display: grid; place-items: center; font-weight: 600; }
   h2 { font-size: 18px; margin: 2px 0; }
   .meta, .detail { margin: 2px 0; color: #666; font-size: 13px; }
+  .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
+  .metric { background: #f6f5f2; border-radius: 8px; padding: 10px; }
+  .metric small { display: block; color: #666; font-size: 12px; }
+  .metric strong { font-size: 20px; font-variant-numeric: tabular-nums; }
   .score { margin: 12px 0; }
   .score p { margin: 4px 0; font-size: 14px; }
   .bar { height: 8px; background: #eee; border-radius: 4px; overflow: hidden; }
@@ -37,8 +41,9 @@
 <header>
   <h1>台大醫院站 周邊餐廳</h1>
   <p>依 Google 評論數由多到少排列。每家店會標記有沒有熱門時段；下方卡片為 Google 官方資料，有即時人潮時會一併顯示。</p>
+  <p>步行距離與步行時間為從台大醫院站出發的 Google 沿路步行路線（非直線距離）；無法計算時顯示 —。人行道資料可能不完整。</p>
   <p id="status">檢查中：19 家餐廳…</p>
-  <p>更新時間 2026-12-05 20:19</p>
+  <p>更新時間 2026-12-08 20:19</p>
 </header>
 <main>
 
@@ -50,6 +55,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">牛排館 · 評分 4.7（17,253 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>405 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>6 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJAfEkOgupQjQREzjn6Y_FME8"></gmp-place-details-place-request>
@@ -70,6 +79,10 @@
         <p class="meta">火鍋店 · 評分 4.7（13,577 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>299 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>4 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJJa2-SwupQjQR7p4rDN4DCVc"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -88,6 +101,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">日式餐廳 · 評分 4.7（10,129 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>481 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>7 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJsUK9SwupQjQRY4hWM4SGPj4"></gmp-place-details-place-request>
@@ -108,6 +125,10 @@
         <p class="meta">日式餐廳 · 評分 4.5（6,784 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>546 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>8 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJd2lnDKCpQjQReTq7BQlF8Kc"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -126,6 +147,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">速食餐廳 · 評分 4.3（5,597 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>574 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>8 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJ48ClIACpQjQRCVfYKGv2OSU"></gmp-place-details-place-request>
@@ -146,6 +171,10 @@
         <p class="meta">義大利餐廳 · 評分 4.6（5,502 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>625 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>9 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJMUqmM3OpQjQRTKkB0Ue1hHA"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -164,6 +193,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">廣東菜餐廳 · 評分 4.1（5,085 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>467 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>7 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJresVEQupQjQR4COwktCqS94"></gmp-place-details-place-request>
@@ -184,6 +217,10 @@
         <p class="meta">日式餐廳 · 評分 3.9（4,676 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>509 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>7 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJv690GnOpQjQRT6if29u0Xco"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -202,6 +239,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">俄國餐廳 · 評分 4.1（4,455 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>607 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>9 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJtZ0SogypQjQREQTIrZgANWI"></gmp-place-details-place-request>
@@ -222,6 +263,10 @@
         <p class="meta">速食餐廳 · 評分 3.9（4,384 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>415 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>6 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJ-Y7icHOpQjQRxMCxcRYEGOE"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -240,6 +285,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">中式餐廳 · 評分 4.2（3,768 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>606 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>9 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJJwMI43OpQjQRwwiSvnmKVyk"></gmp-place-details-place-request>
@@ -260,6 +309,10 @@
         <p class="meta">中式餐廳 · 評分 4.0（3,166 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>461 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>6 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJT1SHrAypQjQRkYqSrpzuimo"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -278,6 +331,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">早餐店 · 評分 4.2（2,377 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>511 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>7 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJ3Td9B3OpQjQRv03vmKfEc1k"></gmp-place-details-place-request>
@@ -298,6 +355,10 @@
         <p class="meta">台式餐廳 · 評分 4.1（2,250 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>553 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>8 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJv5UsG3OpQjQRM04z2oOxT2U"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -316,6 +377,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">日式餐廳 · 評分 4.4（1,982 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>397 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>6 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJ_XCW6HKpQjQR4Advl8k98r4"></gmp-place-details-place-request>
@@ -336,6 +401,10 @@
         <p class="meta">拉麵店 · 評分 4.4（1,525 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>437 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>6 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJe5kqTsWpQjQRuLUxkeZMJ84"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -354,6 +423,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">中式餐廳 · 評分 4.3（1,235 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>675 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>10 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJu2HY4XOpQjQRO1nFq2BnAqI"></gmp-place-details-place-request>
@@ -374,6 +447,10 @@
         <p class="meta">早餐店 · 評分 4.4（1,144 則）</p>
       </div>
     </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>490 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>7 分</strong></div>
+    </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJmVDsrXOpQjQRIoaRvmro8Zg"></gmp-place-details-place-request>
       <gmp-place-popular-times></gmp-place-popular-times>
@@ -392,6 +469,10 @@
         <span class="tag wait">檢查中…</span>
         <p class="meta">台式餐廳 · 評分 4.1（810 則）</p>
       </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>步行距離</small><strong>435 m</strong></div>
+      <div class="metric"><small>步行時間</small><strong>6 分</strong></div>
     </div>
     <gmp-place-details>
       <gmp-place-details-place-request place="ChIJmcwwgYqpQjQRpFcWT7_v4-U"></gmp-place-details-place-request>
